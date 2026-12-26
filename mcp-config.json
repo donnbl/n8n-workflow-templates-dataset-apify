@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "apify-n8n-templates": {
+      "url": "https://mcp.apify.com/?actors=statuesque_mainland/n8n-workflow-templates-scraper",
+      "headers": {
+        "Authorization": "Bearer ${APIFY_TOKEN}"
+      }
+    }
+  }
+}

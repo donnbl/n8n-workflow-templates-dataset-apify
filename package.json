@@ -1,0 +1,27 @@
+{
+  "name": "n8n-workflow-templates-dataset-apify",
+  "version": "1.0.0",
+  "description": "Zero-dependency Node.js client & MCP config for extracting n8n workflow templates, nodes, categories & metadata as clean JSON via Apify.",
+  "main": "index.js",
+  "type": "module",
+  "bin": {
+    "n8n-templates": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "test": "node index.js --help"
+  },
+  "keywords": [
+    "n8n",
+    "n8n-workflows",
+    "ai-agents",
+    "automation",
+    "apify",
+    "mcp",
+    "dataset"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
